@@ -1,0 +1,22 @@
+{
+  "schema_version": "0.1.0",
+  "benchmark_name": "diabetes_external_control",
+  "entries": [
+    {
+      "id": "type_1_diabetes",
+      "canonical_name": "Type 1 Diabetes Mellitus",
+      "category": "Benchmark / Metabolic",
+      "query_strategy": "condition",
+      "related_ids": [],
+      "aliases": ["type 1 diabetes", "T1DM"]
+    },
+    {
+      "id": "type_2_diabetes",
+      "canonical_name": "Type 2 Diabetes Mellitus",
+      "category": "Benchmark / Metabolic",
+      "query_strategy": "condition",
+      "related_ids": [],
+      "aliases": ["type 2 diabetes", "T2DM"]
+    }
+  ]
+}

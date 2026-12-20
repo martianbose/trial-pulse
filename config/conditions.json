@@ -1,0 +1,442 @@
+{
+  "schema_version": "0.1.0",
+  "ontology_resolution": {
+    "status": "pending_build_time_lookup"
+  },
+  "entries": [
+    {
+      "id": "kidney_failure",
+      "canonical_name": "Kidney Failure",
+      "category": "Organ Failure",
+      "query_strategy": "condition",
+      "related_ids": [
+        "organ_failure"
+      ],
+      "aliases": [
+        "kidney failure"
+      ]
+    },
+    {
+      "id": "liver_cirrhosis",
+      "canonical_name": "Liver Cirrhosis",
+      "category": "Organ Failure",
+      "query_strategy": "condition",
+      "related_ids": [
+        "organ_failure"
+      ],
+      "aliases": [
+        "liver cirrhosis"
+      ]
+    },
+    {
+      "id": "hepatitis_fulminant",
+      "canonical_name": "Fulminant Hepatitis",
+      "category": "Organ Failure",
+      "query_strategy": "condition",
+      "related_ids": [
+        "organ_failure"
+      ],
+      "aliases": [
+        "fulminant hepatitis"
+      ]
+    },
+    {
+      "id": "cardiomyopathy",
+      "canonical_name": "Cardiomyopathy",
+      "category": "Cardiac",
+      "query_strategy": "condition",
+      "related_ids": [
+        "organ_failure"
+      ],
+      "aliases": [
+        "cardiomyopathy"
+      ]
+    },
+    {
+      "id": "organ_failure",
+      "canonical_name": "Organ Failure",
+      "category": "Organ Failure",
+      "query_strategy": "condition",
+      "related_ids": [
+        "kidney_failure",
+        "liver_cirrhosis",
+        "hepatitis_fulminant",
+        "cardiomyopathy"
+      ],
+      "aliases": [
+        "organ failure"
+      ]
+    },
+    {
+      "id": "sle",
+      "canonical_name": "Systemic Lupus Erythematosus",
+      "category": "Autoimmune",
+      "query_strategy": "condition",
+      "related_ids": [
+        "sle_nephritis"
+      ],
+      "aliases": [
+        "systemic lupus erythematosus"
+      ]
+    },
+    {
+      "id": "sle_nephritis",
+      "canonical_name": "Lupus Nephritis",
+      "category": "Autoimmune",
+      "query_strategy": "condition",
+      "related_ids": [
+        "sle"
+      ],
+      "aliases": [
+        "lupus nephritis"
+      ]
+    },
+    {
+      "id": "chronic_lung_disease",
+      "canonical_name": "Chronic Lung Disease",
+      "category": "Respiratory",
+      "query_strategy": "condition",
+      "related_ids": [
+        "copd"
+      ],
+      "aliases": [
+        "chronic lung disease"
+      ]
+    },
+    {
+      "id": "copd",
+      "canonical_name": "COPD",
+      "category": "Respiratory",
+      "query_strategy": "condition",
+      "related_ids": [
+        "chronic_lung_disease"
+      ],
+      "aliases": [
+        "copd"
+      ]
+    },
+    {
+      "id": "mnd",
+      "canonical_name": "Motor Neuron Disease",
+      "category": "Neurological",
+      "query_strategy": "condition",
+      "related_ids": [
+        "mnd_permanent"
+      ],
+      "aliases": [
+        "motor neuron disease"
+      ]
+    },
+    {
+      "id": "mnd_permanent",
+      "canonical_name": "Permanent Motor Neuron Deficit",
+      "category": "Neurological",
+      "query_strategy": "condition",
+      "related_ids": [
+        "mnd"
+      ],
+      "aliases": [
+        "amyotrophic lateral sclerosis"
+      ]
+    },
+    {
+      "id": "stroke",
+      "canonical_name": "Stroke",
+      "category": "Neurovascular",
+      "query_strategy": "condition",
+      "related_ids": [
+        "paralysis",
+        "loss_of_speech",
+        "coma"
+      ],
+      "aliases": [
+        "stroke"
+      ]
+    },
+    {
+      "id": "tbi_major",
+      "canonical_name": "Major Traumatic Brain Injury",
+      "category": "Neurovascular",
+      "query_strategy": "condition",
+      "related_ids": [
+        "paralysis",
+        "loss_of_speech",
+        "coma"
+      ],
+      "aliases": [
+        "traumatic brain injury"
+      ]
+    },
+    {
+      "id": "paralysis",
+      "canonical_name": "Paralysis",
+      "category": "Sequelae",
+      "query_strategy": "sub_cohort",
+      "related_ids": [
+        "stroke",
+        "tbi_major"
+      ],
+      "aliases": [
+        "paralysis"
+      ]
+    },
+    {
+      "id": "loss_of_speech",
+      "canonical_name": "Loss of Speech",
+      "category": "Sequelae",
+      "query_strategy": "sub_cohort",
+      "related_ids": [
+        "stroke",
+        "tbi_major"
+      ],
+      "aliases": [
+        "aphasia"
+      ]
+    },
+    {
+      "id": "coma",
+      "canonical_name": "Coma",
+      "category": "Sequelae",
+      "query_strategy": "sub_cohort",
+      "related_ids": [
+        "stroke",
+        "tbi_major"
+      ],
+      "aliases": [
+        "coma"
+      ]
+    },
+    {
+      "id": "apallic_syndrome",
+      "canonical_name": "Apallic Syndrome",
+      "category": "Sequelae",
+      "query_strategy": "sub_cohort",
+      "related_ids": [
+        "coma"
+      ],
+      "aliases": [
+        "vegetative state"
+      ]
+    },
+    {
+      "id": "terminal_illness",
+      "canonical_name": "Terminal Illness",
+      "category": "Care Setting",
+      "query_strategy": "sub_cohort",
+      "related_ids": [],
+      "aliases": [
+        "terminal illness"
+      ]
+    },
+    {
+      "id": "pneumonectomy",
+      "canonical_name": "Pneumonectomy",
+      "category": "Thoracic Surgery",
+      "query_strategy": "intervention",
+      "related_ids": [
+        "chronic_lung_disease"
+      ],
+      "aliases": [
+        "pneumonectomy"
+      ]
+    },
+    {
+      "id": "heart_valve_repair_replace",
+      "canonical_name": "Heart Valve Repair or Replacement",
+      "category": "Cardiac Surgery",
+      "query_strategy": "intervention",
+      "related_ids": [
+        "cardiomyopathy"
+      ],
+      "aliases": [
+        "heart valve replacement"
+      ]
+    },
+    {
+      "id": "cancer",
+      "canonical_name": "Cancer",
+      "category": "Oncology",
+      "query_strategy": "condition",
+      "related_ids": [],
+      "aliases": [
+        "cancer"
+      ]
+    },
+    {
+      "id": "ms",
+      "canonical_name": "Multiple Sclerosis",
+      "category": "Neurological",
+      "query_strategy": "condition",
+      "related_ids": [],
+      "aliases": [
+        "multiple sclerosis"
+      ]
+    },
+    {
+      "id": "alzheimers",
+      "canonical_name": "Alzheimer Disease",
+      "category": "Neurological",
+      "query_strategy": "condition",
+      "related_ids": [],
+      "aliases": [
+        "alzheimer disease"
+      ]
+    },
+    {
+      "id": "parkinsons",
+      "canonical_name": "Parkinson Disease",
+      "category": "Neurological",
+      "query_strategy": "condition",
+      "related_ids": [],
+      "aliases": [
+        "parkinson disease"
+      ]
+    },
+    {
+      "id": "aplastic_anaemia",
+      "canonical_name": "Aplastic Anaemia",
+      "category": "Hematology",
+      "query_strategy": "condition",
+      "related_ids": [],
+      "aliases": [
+        "aplastic anemia"
+      ]
+    },
+    {
+      "id": "cjd",
+      "canonical_name": "Creutzfeldt-Jakob Disease",
+      "category": "Neurological",
+      "query_strategy": "condition",
+      "related_ids": [],
+      "aliases": [
+        "creutzfeldt-jakob disease"
+      ]
+    },
+    {
+      "id": "myocardial_infarction",
+      "canonical_name": "Myocardial Infarction",
+      "category": "Cardiac",
+      "query_strategy": "condition",
+      "related_ids": [
+        "cardiomyopathy"
+      ],
+      "aliases": [
+        "myocardial infarction"
+      ]
+    },
+    {
+      "id": "pulmonary_embolism",
+      "canonical_name": "Pulmonary Embolism",
+      "category": "Respiratory",
+      "query_strategy": "condition",
+      "related_ids": [],
+      "aliases": [
+        "pulmonary embolism"
+      ]
+    },
+    {
+      "id": "septic_shock",
+      "canonical_name": "Septic Shock",
+      "category": "Critical Care",
+      "query_strategy": "condition",
+      "related_ids": [
+        "organ_failure"
+      ],
+      "aliases": [
+        "septic shock"
+      ]
+    },
+    {
+      "id": "ards",
+      "canonical_name": "Acute Respiratory Distress Syndrome",
+      "category": "Respiratory",
+      "query_strategy": "condition",
+      "related_ids": [
+        "organ_failure"
+      ],
+      "aliases": [
+        "ards"
+      ]
+    },
+    {
+      "id": "subarachnoid_hemorrhage",
+      "canonical_name": "Subarachnoid Hemorrhage",
+      "category": "Neurovascular",
+      "query_strategy": "condition",
+      "related_ids": [
+        "stroke"
+      ],
+      "aliases": [
+        "subarachnoid hemorrhage"
+      ]
+    },
+    {
+      "id": "status_epilepticus",
+      "canonical_name": "Status Epilepticus",
+      "category": "Neurological",
+      "query_strategy": "condition",
+      "related_ids": [],
+      "aliases": [
+        "status epilepticus"
+      ]
+    },
+    {
+      "id": "huntingtons",
+      "canonical_name": "Huntington Disease",
+      "category": "Neurological",
+      "query_strategy": "condition",
+      "related_ids": [],
+      "aliases": [
+        "huntington disease"
+      ]
+    },
+    {
+      "id": "pulmonary_fibrosis",
+      "canonical_name": "Pulmonary Fibrosis",
+      "category": "Respiratory",
+      "query_strategy": "condition",
+      "related_ids": [
+        "chronic_lung_disease"
+      ],
+      "aliases": [
+        "pulmonary fibrosis"
+      ]
+    },
+    {
+      "id": "pancreatitis_necrotizing",
+      "canonical_name": "Necrotizing Pancreatitis",
+      "category": "GI",
+      "query_strategy": "condition",
+      "related_ids": [
+        "organ_failure"
+      ],
+      "aliases": [
+        "necrotizing pancreatitis"
+      ]
+    },
+    {
+      "id": "aortic_dissection",
+      "canonical_name": "Aortic Dissection",
+      "category": "Vascular",
+      "query_strategy": "condition",
+      "related_ids": [
+        "heart_valve_repair_replace"
+      ],
+      "aliases": [
+        "aortic dissection"
+      ]
+    },
+    {
+      "id": "encephalitis_severe",
+      "canonical_name": "Severe Encephalitis",
+      "category": "Infectious",
+      "query_strategy": "condition",
+      "related_ids": [
+        "coma"
+      ],
+      "aliases": [
+        "encephalitis"
+      ]
+    }
+  ]
+}
