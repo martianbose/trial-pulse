@@ -31,9 +31,10 @@ jobs:
 import json, os
 from pathlib import Path
 catalog = json.loads(Path("config/conditions.json").read_text(encoding="utf-8"))
+raw_score = os.environ.get("INPUT_MIN_SCORE") or "1.0"
 out = {
     "schema_version": catalog.get("schema_version", "0.1.0"),
-    "min_score": float(os.environ.get("INPUT_MIN_SCORE", "1.0")),
+    "min_score": float(raw_score),
     "entry_count": len(catalog.get("entries", [])),
     "status": "seeded_from_catalog",
 }
