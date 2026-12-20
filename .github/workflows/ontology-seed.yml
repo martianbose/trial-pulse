@@ -23,6 +23,8 @@ jobs:
       - name: Validate catalog
         run: python -m normalization.validate --registry config/conditions.json
       - name: Write ontology seed artifact
+        env:
+          INPUT_MIN_SCORE: ${{ inputs.min_score }}
         run: |
           mkdir -p artifacts
           python - <<'PY'
@@ -37,8 +39,6 @@ out = {
 }
 Path("artifacts/ontology_seed.json").write_text(json.dumps(out, indent=2) + "\n", encoding="utf-8")
 PY
-        env:
-          INPUT_MIN_SCORE: ${{ inputs.min_score }}
       - name: Upload ontology seed artifact
         uses: actions/upload-artifact@v4
         with:
