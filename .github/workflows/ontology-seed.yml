@@ -1,0 +1,46 @@
+name: ontology-seed
+on:
+  workflow_dispatch:
+    inputs:
+      min_score:
+        description: "Minimum ontology match score threshold"
+        required: false
+        default: "1.0"
+        type: string
+
+jobs:
+  seed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+      - name: Validate catalog
+        run: python -m normalization.validate --registry config/conditions.json
+      - name: Write ontology seed artifact
+        run: |
+          mkdir -p artifacts
+          python - <<'PY'
+import json, os
+from pathlib import Path
+catalog = json.loads(Path("config/conditions.json").read_text(encoding="utf-8"))
+out = {
+    "schema_version": catalog.get("schema_version", "0.1.0"),
+    "min_score": float(os.environ.get("INPUT_MIN_SCORE", "1.0")),
+    "entry_count": len(catalog.get("entries", [])),
+    "status": "seeded_from_catalog",
+}
+Path("artifacts/ontology_seed.json").write_text(json.dumps(out, indent=2) + "\n", encoding="utf-8")
+PY
+        env:
+          INPUT_MIN_SCORE: ${{ inputs.min_score }}
+      - name: Upload ontology seed artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: trialpulse-ontology-seed
+          path: artifacts/ontology_seed.json
