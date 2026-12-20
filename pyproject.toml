@@ -16,3 +16,12 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+include = [
+  "ingestion*",
+  "normalization*",
+  "enrichment*",
+  "analytics*",
+  "ui*",
+]
